@@ -2,7 +2,7 @@
 # (publish.yml update-homebrew job) on each release.
 cask "nereids" do
   version "0.3.1"
-  sha256 :no_check
+  sha256 "701217fae38e825c513c0c1ff6773d740cf56179a290461448871d3fa5ea0d40"
 
   url "https://github.com/ornlneutronimaging/NEREIDS/releases/download/v#{version}/nereids-#{version}-macos-arm64.dmg"
   name "NEREIDS"

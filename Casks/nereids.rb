@@ -1,8 +1,8 @@
 # Canonical cask — version and sha256 are updated automatically by CI
 # (publish.yml update-homebrew job) on each release.
 cask "nereids" do
-  version "0.3.1"
-  sha256 "701217fae38e825c513c0c1ff6773d740cf56179a290461448871d3fa5ea0d40"
+  version "0.4.0"
+  sha256 "1f4239b0a1bc77dae56d69503d232689dd223f56d0cb482219d9e0dcfd0c1cba"
 
   url "https://github.com/ornlneutronimaging/NEREIDS/releases/download/v#{version}/nereids-#{version}-macos-arm64.dmg"
   name "NEREIDS"
